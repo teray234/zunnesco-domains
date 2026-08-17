@@ -1,0 +1,14 @@
+.zndo-wrap {
+	max-width: 1100px;
+}
+.zndo-form input,
+.zndo-form select {
+	margin-right: 6px;
+	margin-bottom: 6px;
+}
+.zndo-filters {
+	margin: 12px 0;
+}
+.zndo-sandbox {
+	color: #8a6d3b;
+}

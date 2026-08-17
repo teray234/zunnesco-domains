@@ -1,0 +1,25 @@
+{
+    "name": "zunnesco/domains",
+    "description": "Zunnesco Domains Core — Laravel control plane plus WordPress client.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "zunnesco-dev",
+            "homepage": "https://github.com/zunnesco-dev"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zunnesco\\Domains\\": "src/",
+            "Zunnesco\\Domains\\Registrar\\": "control-plane/packages/registrar-sdk/src/",
+            "Zunnesco\\Domains\\DnsProvider\\": "control-plane/packages/dns-provider-sdk/src/",
+            "Zunnesco\\Domains\\Schema\\": "control-plane/packages/domain-schema/src/",
+            "Zunnesco\\Domains\\Pricing\\": "control-plane/packages/pricing-engine/src/",
+            "Zunnesco\\Domains\\Events\\": "control-plane/packages/domain-events/src/"
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "zunnesco/registrar-sdk",
+    "description": "Registrar adapter contract and sandbox/stub drivers.",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zunnesco\\Domains\\Registrar\\": "src/"
+        }
+    }
+}

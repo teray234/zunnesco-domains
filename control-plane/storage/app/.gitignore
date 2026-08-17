@@ -1,0 +1,10 @@
+*
+!private/
+!private/**
+!public/
+!public/**
+!keys/
+!keys/.gitignore
+!packages/
+!packages/.gitignore
+!.gitignore

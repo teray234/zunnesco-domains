@@ -1,0 +1,12 @@
+{
+    "name": "zunnesco/pricing-engine",
+    "description": "Integer minor-unit prices and checkout authorize/submit/capture.",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zunnesco\\Domains\\Pricing\\": "src/"
+        }
+    }
+}

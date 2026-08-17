@@ -1,0 +1,12 @@
+{
+    "name": "zunnesco/domain-events",
+    "description": "Canonical domain lifecycle event names.",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zunnesco\\Domains\\Events\\": "src/"
+        }
+    }
+}

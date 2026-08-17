@@ -1,0 +1,12 @@
+{
+    "name": "zunnesco/dns-provider-sdk",
+    "description": "DNS provider adapters. Separate from registrar.",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zunnesco\\Domains\\DnsProvider\\": "src/"
+        }
+    }
+}

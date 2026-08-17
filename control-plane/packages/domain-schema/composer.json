@@ -1,0 +1,12 @@
+{
+    "name": "zunnesco/domain-schema",
+    "description": "Domain name, scoring, HMAC, and secret masking.",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zunnesco\\Domains\\Schema\\": "src/"
+        }
+    }
+}
